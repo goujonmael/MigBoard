@@ -1,0 +1,51 @@
+# Gradle
+.gradle/
+**/build/
+/build/
+
+# Local configuration
+local.properties
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+.idea/**
+*.iws
+*.ipr
+
+# Kotlin / Java
+out/
+*.class
+*.log
+
+# Android specific
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+
+# Keystore files
+*.jks
+*.keystore
+
+# Generated files
+.gradle/
+build/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Others
+.gradle-test-kit/
+
+# Keep the Gradle wrapper jar and properties (committed by default)
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
